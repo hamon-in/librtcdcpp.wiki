@@ -1,4 +1,6 @@
+# Simple throughput test
 
+Commit: https://github.com/hamon-in/librtcdcpp/commit/b57943f7c2e07567d102b95dc637bbff866b75ad
 
 | Payload size | Data Rate | Total transferred |
 ---------------|-----------|-------------------|

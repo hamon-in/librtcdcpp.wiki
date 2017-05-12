@@ -13,6 +13,7 @@ Commit: https://github.com/hamon-in/librtcdcpp/commit/b57943f7c2e07567d102b95dc6
 | 32 kB        | 9.32 MB/s | 62.5 MB           |
 | 64 kB        | 9.10 MB/s | 125 MB            |
 | 128 kB       | 3.30 MB/s | 250 MB            |
+| 150 kB       | 1.10 MB/s | 292 MB            |
 
 * Peak data rates of 9.32 MB/s was recorded for 32 kB fixed payloads. (32 kB * 2000)
 * Peak data rate exceeds the throughput measured in [a study](http://cse.aalto.fi/en/midcom-serveattachmentguid-1e5c98ab0819a0cc98a11e59ec1ad6153cbd4ebd4eb/eskola_webrtc.pdf) (for 10ms RTT)

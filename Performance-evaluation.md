@@ -19,3 +19,16 @@ Tag: [simpletest1](https://github.com/hamon-in/librtcdcpp/releases/tag/simpletes
 * Peak data rate exceeds the throughput measured in [a study](http://cse.aalto.fi/en/midcom-serveattachmentguid-1e5c98ab0819a0cc98a11e59ec1ad6153cbd4ebd4eb/eskola_webrtc.pdf) (for 10ms RTT)
 * All of the above was recorded with retransmission wait times modified to (15 + n) milliseconds (n >= 0) which was found to be the optimal value.
 * The performance test was carried between Chrome and testclient.cpp locally.
+
+# Cpp to cpp 
+
+| Payload size | Data Rate  | Total transferred |
+---------------|------------|-------------------|
+| 2 kB         | 8.41 MB/s  | 3 MB              |
+| 4 kB         | 9.18 MB/s  | 7 MB              |
+| 8 kB         | 10.66 MB/s | 15 MB             |
+| 16 kB        | 11.35 MB/s | 31 MB             |
+| 32 kB        | 10.50 MB/s | 62 MB             |
+| 64 kB        | 9.46 MB/s  | 125 MB            |
+| 128 kB       | 2.79 MB/s  | 250 MB            |
+| 150 kB       | 1.10 MB/s | 292 MB            |

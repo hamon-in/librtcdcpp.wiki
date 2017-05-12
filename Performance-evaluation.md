@@ -1,6 +1,6 @@
 # Simple throughput test
 
-Commit: https://github.com/hamon-in/librtcdcpp/commit/b57943f7c2e07567d102b95dc637bbff866b75ad
+Tag: [simpletest1](https://github.com/hamon-in/librtcdcpp/releases/tag/simpletest1)
 
 *Each payload was sent 2000 times.*
 

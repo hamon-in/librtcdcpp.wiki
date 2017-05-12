@@ -4,6 +4,8 @@ Commit: https://github.com/hamon-in/librtcdcpp/commit/b57943f7c2e07567d102b95dc6
 
 | Payload size | Data Rate | Total transferred |
 ---------------|-----------|-------------------|
+| 2 kB         | 5.49 MB/s | 3 MB              |
+| 4 kB         | 7.72 MB/s | 7 MB              |
 | 8 kB         | 8.22 MB/s | 15 MB             |
 | 16 kB        | 9.23 MB/s | 31 MB             |
 | 32 kB        | 9.32 MB/s | 62.5 MB           |

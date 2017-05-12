@@ -2,6 +2,8 @@
 
 Commit: https://github.com/hamon-in/librtcdcpp/commit/b57943f7c2e07567d102b95dc637bbff866b75ad
 
+*Each payload was sent 2000 times.*
+
 | Payload size | Data Rate | Total transferred |
 ---------------|-----------|-------------------|
 | 2 kB         | 5.49 MB/s | 3 MB              |
@@ -14,7 +16,6 @@ Commit: https://github.com/hamon-in/librtcdcpp/commit/b57943f7c2e07567d102b95dc6
 
 * Peak data rates of 9.32 MB/s was recorded for 32 kB fixed payloads. (32 kB * 2000)
 * Peak data rate exceeds the throughput measured in [a study](http://cse.aalto.fi/en/midcom-serveattachmentguid-1e5c98ab0819a0cc98a11e59ec1ad6153cbd4ebd4eb/eskola_webrtc.pdf) (for 10ms RTT)
-* Each payload was sent 2000 times.
 * All of the above was recorded with retransmission wait times modified to (15 + n) milliseconds (n >= 0) which was found to be the optimal value.
 * The performance test was carried between Chrome and testclient.cpp locally.
 * CPU usage would spike to about 50-80% for each Chrome and the Cpp testclient process possibly during each retransmission.

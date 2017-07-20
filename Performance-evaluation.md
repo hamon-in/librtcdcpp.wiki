@@ -45,6 +45,6 @@ Between two python scripts.
 | 32 kB        | 12.29 MB/s | 62.5 MB           |
 | 64 kB        | 11.74 MB/s | 125 MB            |
 | 128 kB       | 1.90 MB/s  | 250 MB            |
-| 150 kB       |   | 292 MB            |
+| 150 kB       | 0.92 MB/s  | 292.97 MB         |
 
 C wrapper might give comparable results to C++ performance.

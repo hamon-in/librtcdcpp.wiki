@@ -1,7 +1,8 @@
-# Active branches
-
+# [Active branches](https://github.com/hamon-in/librtcdcpp/branches/active)
+Sorted according to chronological ascending order. (Most recent branch last)
 * wrapper
 * wrapper_i (branched off wrapper)
+* python_bindings_i
 
 # Archival branches
 

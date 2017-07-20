@@ -32,3 +32,19 @@ Tag: [record_cpu](https://github.com/hamon-in/librtcdcpp/releases/tag/record_cpu
 | 64 kB        | 9.46 MB/s  | 125 MB            |
 | 128 kB       | 2.79 MB/s  | 250 MB            |
 | 150 kB       | 1.10 MB/s  | 292 MB            |
+
+# Python binding test
+Between two python scripts.
+
+| Payload size | Data Rate  | Total transferred |
+---------------|------------|-------------------|
+| 2 kB         | 6.46 MB/s | 3.90 MB              |
+| 4 kB         | 10.51 MB/s | 7.81 MB              |
+| 8 kB         | 11.93 MB/s | 15.62 MB             |
+| 16 kB        | 12.02 MB/s | 31.25 MB             |
+| 32 kB        | 12.29 MB/s | 62.5 MB             |
+| 64 kB        |    | 125 MB            |
+| 128 kB       |    | 250 MB            |
+| 150 kB       |   | 292 MB            |
+
+C wrapper might give comparable results to C++ performance.

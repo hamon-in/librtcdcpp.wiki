@@ -35,6 +35,7 @@ Tag: [record_cpu](https://github.com/hamon-in/librtcdcpp/releases/tag/record_cpu
 
 # Python binding test
 Between two python scripts.
+
 Tag: [python_perf](https://github.com/hamon-in/librtcdcpp/releases/tag/python_perf)
 
 | Payload size | Data Rate  | Total transferred |

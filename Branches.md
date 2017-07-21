@@ -1,9 +1,8 @@
 # [Active branches](https://github.com/hamon-in/librtcdcpp/branches/active)
 Sorted according to chronological ascending order. (Most recent branch last)
-* wrapper
-* wrapper_i (branched off wrapper)
-* python_bindings_i
-
+* wrapper [Set to delete]
+* wrapper_i (branched off wrapper) [Set to delete]
+* python_bindings_i 
 # Archival branches
 
 * alpine (changes merged/rebased onto wrapper)

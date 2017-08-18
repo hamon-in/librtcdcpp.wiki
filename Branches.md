@@ -1,5 +1,5 @@
 # [Active branches](https://github.com/hamon-in/librtcdcpp/branches/active)
-Sorted according to chronological ascending order. (Most recent branch last)
+Sorted according to chronological ascending order. (Most recent branch last under each heading)
 Strikethroughs = deleted branch.
 
 * ~~wrapper [Set to delete]~~

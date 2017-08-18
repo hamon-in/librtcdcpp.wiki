@@ -1,14 +1,16 @@
 # [Active branches](https://github.com/hamon-in/librtcdcpp/branches/active)
 Sorted according to chronological ascending order. (Most recent branch last)
-* wrapper [Set to delete]
-* wrapper_i (branched off wrapper) [Set to delete]
-* python_bindings_i [Set to delete, tag referenced in wiki] [mp-zmq will supersede]
+Strikethroughs = deleted branch.
+
+* ~~wrapper [Set to delete]~~
+* ~~wrapper_i (branched off wrapper) [Set to delete]~~
+* python_bindings_i [Set to delete, mp-zmq will supersede]
 # Archival branches
 
-* alpine (changes merged/rebased onto wrapper)
-* perf1 (branched off into wrapper)
-* cpp_to_cpp_conn (Changes already in wrapper/createOffer)
-* cpp_to_cpp_perf (Changes affected in perf1)
+* ~~alpine (changes merged/rebased onto wrapper)~~
+* ~~perf1 (branched off into wrapper)~~
+* ~~cpp_to_cpp_conn (Changes already in wrapper/createOffer)~~
+* ~~cpp_to_cpp_perf (Changes affected in perf1)~~
 
 # Delete after PR gets merged
 

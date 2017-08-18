@@ -2,7 +2,7 @@
 Sorted according to chronological ascending order. (Most recent branch last)
 * wrapper [Set to delete]
 * wrapper_i (branched off wrapper) [Set to delete]
-* python_bindings_i 
+* python_bindings_i [Set to delete, tag referenced in wiki] [mp-zmq will supersede]
 # Archival branches
 
 * alpine (changes merged/rebased onto wrapper)

@@ -1,5 +1,4 @@
-# Simple throughput test with chrome browser (AMD A8-7410 CPU)
-
+# Simple throughput test with chrome browser
 Tag: [record_cpu](https://github.com/hamon-in/librtcdcpp/releases/tag/record_cpu)
 
 *Each payload was sent 2000 times.*
@@ -19,7 +18,7 @@ Tag: [record_cpu](https://github.com/hamon-in/librtcdcpp/releases/tag/record_cpu
 * Peak data rate exceeds the throughput measured in [a study](http://cse.aalto.fi/en/midcom-serveattachmentguid-1e5c98ab0819a0cc98a11e59ec1ad6153cbd4ebd4eb/eskola_webrtc.pdf) (for 10ms RTT)
 * All of the above was recorded with retransmission wait times modified to (15 + n) milliseconds (n >= 0) which was found to be the optimal value.
 
-# Interprocess (AMD A8-7410 CPU)
+# Interprocess
 
 | Payload size | Data Rate  | Total transferred |
 ---------------|------------|-------------------|
@@ -32,7 +31,7 @@ Tag: [record_cpu](https://github.com/hamon-in/librtcdcpp/releases/tag/record_cpu
 | 128 kB       | 2.79 MB/s  | 250 MB            |
 | 150 kB       | 1.10 MB/s  | 292 MB            |
 
-# Python binding test (AMD A8-7410 CPU)
+# Python binding test
 Between two python scripts.
 
 Tag: [python_perf](https://github.com/hamon-in/librtcdcpp/releases/tag/python_perf)

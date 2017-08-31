@@ -18,3 +18,7 @@ Strikethroughs = deleted branch.
 * doc
 * createOffer
 * datachannel_close
+
+# Local branches
+
+* datachannel_close has dirty commits. Instead, dc_close1 -> hamon/datachannel_close

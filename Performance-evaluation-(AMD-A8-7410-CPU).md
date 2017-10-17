@@ -49,5 +49,5 @@ Tag: [python_perf](https://github.com/hamon-in/librtcdcpp/releases/tag/python_pe
 
 # Python concurrent test (protobuf + zmq)
 * commit hash: 02a384a40e3d0939ba743b124fc8b31836ee497e)
-
+Two peers at a time with same packet sizes.
 ![](http://image.ibb.co/m3j2qm/AMD_librtcdcpp.png)

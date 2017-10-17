@@ -46,3 +46,8 @@ Tag: [python_perf](https://github.com/hamon-in/librtcdcpp/releases/tag/python_pe
 | 64 kB        | 11.74 MB/s | 125 MB            |
 | 128 kB       | 1.90 MB/s  | 250 MB            |
 | 150 kB       | 0.92 MB/s  | 292.97 MB         |
+
+# Python concurrent test (protobuf + zmq)
+* commit hash: 02a384a40e3d0939ba743b124fc8b31836ee497e)
+
+![](http://image.ibb.co/m3j2qm/AMD_librtcdcpp.png)

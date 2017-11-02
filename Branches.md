@@ -4,8 +4,8 @@ Strikethroughs = deleted branch.
 
 * ~~wrapper [Set to delete]~~
 * ~~wrapper_i (branched off wrapper) [Set to delete]~~
-* python_bindings_i [Set to delete, mp-zmq will supersede]
-* protobuf (multiprocess zmq + protobuf for serializing callback arguments to run on parent process) [Set to delete]
+* ~~python_bindings_i [Set to delete, mp-zmq will supersede]~~
+* ~~protobuf (multiprocess zmq + protobuf for serializing callback arguments to run on parent process) [Set to delete]~~
 * centrifugo-signalling
 
 # Archival branches

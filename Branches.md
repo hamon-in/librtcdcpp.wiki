@@ -15,7 +15,6 @@ Strikethroughs = deleted branch.
 * ~~perf1 (branched off into wrapper)~~
 * ~~cpp_to_cpp_conn (Changes already in wrapper/createOffer)~~
 * ~~cpp_to_cpp_perf (Changes affected in perf1)~~
-* upstream (original fork)
 
 # Delete after PR gets merged
 

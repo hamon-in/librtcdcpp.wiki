@@ -6,7 +6,8 @@ Strikethroughs = deleted branch.
 * ~~wrapper_i (branched off wrapper) [Set to delete]~~
 * ~~python_bindings_i [Set to delete, mp-zmq will supersede]~~
 * ~~protobuf (multiprocess zmq + protobuf for serializing callback arguments to run on parent process) [Set to delete]~~
-* centrifugo-signalling
+* centrifugo-signalling (set to delete as it's renamed to 'master')
+* master
 
 # Archival branches
 
@@ -14,6 +15,7 @@ Strikethroughs = deleted branch.
 * ~~perf1 (branched off into wrapper)~~
 * ~~cpp_to_cpp_conn (Changes already in wrapper/createOffer)~~
 * ~~cpp_to_cpp_perf (Changes affected in perf1)~~
+* upstream (original fork)
 
 # Delete after PR gets merged
 

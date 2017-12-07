@@ -7,6 +7,7 @@ Strikethroughs = deleted branch.
 * ~~python_bindings_i [Set to delete, mp-zmq will supersede]~~
 * ~~protobuf (multiprocess zmq + protobuf for serializing callback arguments to run on parent process) [Set to delete]~~
 * centrifugo-signalling (set to delete as it's renamed to 'master')
+* chan_type (contains channel_type and reliability implementations; delete if no bugs)
 * master
 
 # Archival branches
